@@ -1,0 +1,10 @@
+# Pinned to the versions this build is tested against (Python 3.11–3.14).
+# numpy is required by extract.py's preprocessing; pandas is intentionally
+# absent (pytesseract only needs it for its unused DataFrame output mode).
+pytesseract>=0.3.13
+Pillow>=11.0
+numpy>=2.1
+openpyxl>=3.1.5
+fastapi>=0.115
+python-multipart>=0.0.18
+uvicorn[standard]>=0.32

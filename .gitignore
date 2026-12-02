@@ -1,0 +1,10 @@
+/input/
+/output/
+/.venv*/
+/python/
+/Tesseract-OCR/
+/dist/
+__pycache__/
+*.pyc
+*.exe
+/Shablon.xlsx
